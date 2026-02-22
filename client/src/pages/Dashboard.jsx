@@ -57,10 +57,8 @@ const Dashboard = () => {
       className="space-y-6 pt-4"
     >
       
-      {/* Header Banner */}
       <motion.div variants={itemVariants} className="relative overflow-hidden glass-panel bg-gradient-to-r from-[#0f172a] to-[#030712] p-8 md:p-10 rounded-3xl border border-white/10 group">
         
-        {/* Decorative Grid Background */}
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CgkJPHBhdGggZD0iTTU5LjUgMGwuNS41di0xTC0uNS0uNWgtMXYxbDU5LjUgNTloMXYtMW0wLTU5LjV2MWgtMmwtNTkgNTloLzJ2LTJoNTlsMTI1Ljk5LTExOS45OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMDMpIiBzdHJva2Utd2lkdGg9IjEiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPgoJPC9zdmc+')] [mask-image:linear-gradient(to_bottom,white,transparent)] z-0" />
         
         <div className="absolute -top-24 -right-24 w-64 h-64 bg-[var(--primary-cyan)]/20 rounded-full blur-[80px]" />
@@ -78,10 +76,8 @@ const Dashboard = () => {
         </div>
       </motion.div>
 
-      {/* Bento Grid */}
       <div className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-12 gap-6">
         
-        {/* Main Stat: Nodes */}
         <motion.div variants={itemVariants} className="lg:col-span-4 glass-panel bg-[#0f172a]/80 p-6 rounded-3xl border border-white/5 relative overflow-hidden group">
           <div className="absolute inset-x-0 bottom-0 h-1 bg-gradient-to-r from-transparent via-[var(--primary-cyan)] to-transparent opacity-30 group-hover:opacity-100 transition-opacity" />
           <div className="flex justify-between items-start mb-10">
@@ -94,7 +90,6 @@ const Dashboard = () => {
           </div>
         </motion.div>
 
-        {/* Main Stat: Roles */}
         <motion.div variants={itemVariants} className="lg:col-span-4 glass-panel bg-[#0f172a]/80 p-6 rounded-3xl border border-white/5 relative overflow-hidden group">
           <div className="absolute inset-x-0 bottom-0 h-1 bg-gradient-to-r from-transparent via-[var(--accent-purple)] to-transparent opacity-30 group-hover:opacity-100 transition-opacity" />
           <div className="flex justify-between items-start mb-10">
@@ -107,7 +102,6 @@ const Dashboard = () => {
           </div>
         </motion.div>
         
-        {/* Processing Load Widget */}
         <motion.div variants={itemVariants} className="lg:col-span-4 glass-panel bg-gradient-to-br from-indigo-900/40 to-black/40 p-6 rounded-3xl border border-indigo-500/20 relative overflow-hidden flex flex-col justify-between">
           <div className="absolute -right-6 -top-6 w-32 h-32 bg-indigo-500/20 rounded-full blur-[40px]" />
           
@@ -137,7 +131,6 @@ const Dashboard = () => {
           </div>
         </motion.div>
         
-        {/* System Terminal - Wide Widget */}
         <motion.div variants={itemVariants} className="lg:col-span-8 glass-panel bg-black/40 p-1 rounded-3xl border border-white/5 relative overflow-hidden">
           <div className="bg-[#0a0a0a] rounded-[22px] p-6 h-full flex flex-col font-mono text-sm relative">
              <div className="flex items-center justify-between mb-6 pb-4 border-b border-white/5">
@@ -172,7 +165,6 @@ const Dashboard = () => {
           </div>
         </motion.div>
 
-        {/* Security / System Info Widget */}
         <motion.div variants={itemVariants} className="lg:col-span-4 glass-panel bg-[#0f172a]/60 p-6 rounded-3xl border border-white/5">
           <h3 className="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-6 flex items-center gap-2">
             <Server className="w-4 h-4 text-[var(--accent-purple)]" /> Server Status

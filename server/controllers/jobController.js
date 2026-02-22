@@ -1,4 +1,3 @@
-// Simulated Database (Table 2 - Job Postings)
 let jobs = [
     {
       id: 1,
@@ -28,19 +27,16 @@ let jobs = [
     }
   ];
   
-  // Get all jobs
   export const getJobs = (req, res) => {
     res.json(jobs);
   };
   
-  // Get single job
   export const getJobById = (req, res) => {
     const job = jobs.find(j => j.id === parseInt(req.params.id));
     if (job) res.json(job);
     else res.status(404).json({ message: "Job not found" });
   };
   
-  // Create job
   export const createJob = (req, res) => {
     const newJob = {
       id: jobs.length + 1,
@@ -52,7 +48,6 @@ let jobs = [
     res.status(201).json(newJob);
   };
   
-  // Delete job
   export const deleteJob = (req, res) => {
     jobs = jobs.filter(j => j.id !== parseInt(req.params.id));
     res.json({ message: "Job removed from pipeline" });

@@ -14,7 +14,6 @@ function App() {
       <Routes>
         <Route path="/" element={<Login />} />
         
-        {/* Protected Routes Wrapper (simulated for now) */}
         <Route element={<Layout />}>
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/jobs" element={<ManageJobs />} />

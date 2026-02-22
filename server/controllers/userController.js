@@ -1,4 +1,3 @@
-// Simulated Database (Table 1 - Users/HR Accounts)
 let users = [
     {
       id: 1,
@@ -29,13 +28,11 @@ let users = [
     }
   ];
   
-  // Authenticate user (Mock login)
   export const authUser = (req, res) => {
     const { email, password } = req.body;
-    // VERY Basic mock auth
     const user = users.find(u => u.email === email || u.name === email);
     
-    if (user && password === "admin") { // We'll accept "admin" password for demo
+    if (user && password === "admin") { 
       res.json({
         id: user.id,
         name: user.name,
@@ -48,12 +45,10 @@ let users = [
     }
   };
   
-  // Get all users
   export const getUsers = (req, res) => {
     res.json(users);
   };
   
-  // Create user
   export const createUser = (req, res) => {
     const newUser = {
       id: users.length + 1,
@@ -65,7 +60,6 @@ let users = [
     res.status(201).json(newUser);
   };
   
-  // Delete user
   export const deleteUser = (req, res) => {
     users = users.filter(u => u.id !== parseInt(req.params.id));
     res.json({ message: "User access revoked" });

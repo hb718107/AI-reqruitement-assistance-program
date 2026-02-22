@@ -34,7 +34,6 @@ const CreateUser = () => {
       }
     } catch (err) {
       console.error(err);
-      // Fallback
       navigate('/users');
     } finally {
       setLoading(false);
@@ -44,7 +43,6 @@ const CreateUser = () => {
   return (
     <div className="animate-fade-in flex flex-col lg:flex-row gap-8">
       
-      {/* Form Area */}
       <div className="flex-1">
         <div className="mb-8">
           <h1 className="text-3xl font-extrabold text-white">User Provisioning</h1>
@@ -55,7 +53,6 @@ const CreateUser = () => {
 
         <form onSubmit={handleSubmit} className="space-y-8">
           
-          {/* Profile Section */}
           <div>
             <h5 className="mb-4 text-[var(--primary-cyan)] font-bold flex items-center gap-2">
               <span className="mono bg-[var(--primary-cyan)] text-[#020617] px-2 py-0.5 rounded text-xs">01</span> Profile Information
@@ -78,7 +75,6 @@ const CreateUser = () => {
 
           <hr className="border-[var(--glass-border)]" />
 
-          {/* Access & Security */}
           <div>
             <h5 className="mb-4 text-[var(--primary-cyan)] font-bold flex items-center gap-2">
               <span className="mono bg-[var(--primary-cyan)] text-[#020617] px-2 py-0.5 rounded text-xs">02</span> Access & Security
@@ -115,7 +111,6 @@ const CreateUser = () => {
         </form>
       </div>
 
-      {/* Sidebar Info */}
       <div className="w-full lg:w-80 glass-card p-6 h-fit sticky top-24">
         <h6 className="uppercase font-bold text-xs text-[var(--primary-cyan)] mb-4 flex items-center gap-2">
           <ShieldAlert className="w-4 h-4" /> Provisioning Guide

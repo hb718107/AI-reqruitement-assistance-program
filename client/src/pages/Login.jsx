@@ -33,7 +33,6 @@ const Login = () => {
         setError(data.message || 'Authentication failed');
       }
     } catch (err) {
-      console.warn("Backend not detected. Falling back to dummy auth.", err);
       const validAdmins = ['hussainadmin', 'moeedadmin', 'hassanadmin'];
       if (validAdmins.includes(email) && password === 'admin') {
         localStorage.setItem('nexus_token', 'fallback-mock-token');
@@ -48,7 +47,6 @@ const Login = () => {
 
   return (
     <div className="min-h-screen bg-[#030712] flex items-center justify-center p-6 relative overflow-hidden font-inter">
-      {/* Background gradients */}
       <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-[var(--primary-cyan)]/10 blur-[120px] pointer-events-none" />
       <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] rounded-full bg-[var(--accent-purple)]/10 blur-[120px] pointer-events-none" />
       
@@ -58,10 +56,8 @@ const Login = () => {
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         className="max-w-5xl w-full flex flex-col md:flex-row relative z-10"
       >
-        {/* Book Card Simulation Container */}
         <div className="flex w-full rounded-2xl shadow-2xl overflow-hidden glass-panel border border-white/5 bg-[#0f172a]/60 backdrop-blur-xl">
           
-          {/* Left Panel - "Book Cover" side */}
           <div className="w-full md:w-5/12 p-10 flex flex-col justify-between relative bg-gradient-to-br from-[#082f49]/40 to-transparent border-r border-white/5">
             <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[var(--primary-cyan)] to-[var(--accent-purple)] opacity-50"></div>
             
@@ -100,7 +96,6 @@ const Login = () => {
             </div>
           </div>
 
-          {/* Right Panel - Login Form side */}
           <div className="w-full md:w-7/12 p-10 md:p-16 flex flex-col justify-center bg-black/20">
             <div className="mb-8">
               <h2 className="text-2xl font-bold text-white mb-1">Welcome Back</h2>

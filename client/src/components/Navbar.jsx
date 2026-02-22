@@ -6,14 +6,12 @@ const Navbar = () => {
   const navigate = useNavigate();
 
   const handleLogout = () => {
-    // Basic mock logout
     localStorage.removeItem('nexus_token');
     navigate('/');
   };
 
   return (
     <nav className="glass-panel sticky top-0 z-50 px-6 py-4 flex items-center justify-between border-b border-white/5 bg-[#0f172a]/40 backdrop-blur-xl">
-      {/* Brand */}
       <div className="flex items-center gap-3">
         <Cpu className="text-[var(--primary-cyan)] w-6 h-6" />
         <span className="font-extrabold text-xl tracking-tighter text-white">
@@ -21,7 +19,6 @@ const Navbar = () => {
         </span>
       </div>
 
-      {/* Navigation Links */}
       <div className="hidden md:flex items-center gap-8">
         <NavLink 
           to="/dashboard" 
@@ -62,7 +59,6 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Action / Auth */}
       <div className="flex items-center gap-4">
         <button 
           onClick={handleLogout}

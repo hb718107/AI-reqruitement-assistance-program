@@ -24,11 +24,10 @@ const CreateJob = () => {
     setLoading(true);
 
     try {
-      // Convert comma separated string to array for backend
       const payload = {
         ...formData,
         required_skills: formData.required_skills.split(',').map(s => s.trim()).filter(Boolean),
-        created_by: 1 // hardcoded admin for mock
+        created_by: 1
       };
 
       const res = await fetch('http://localhost:5000/api/jobs', {
@@ -42,7 +41,6 @@ const CreateJob = () => {
       }
     } catch (err) {
       console.error(err);
-      // Fallback navigation if backend is down
       navigate('/jobs'); 
     } finally {
       setLoading(false);
@@ -60,7 +58,6 @@ const CreateJob = () => {
 
       <form onSubmit={handleSubmit} className="space-y-6">
         
-        {/* Core Info */}
         <div className="glass-card p-6">
           <div className="flex items-center gap-2 mb-6 text-xl font-bold text-[var(--accent-purple)]">
             <Target className="w-5 h-5" /> 1. Operational Parameters
@@ -96,7 +93,6 @@ const CreateJob = () => {
           </div>
         </div>
 
-        {/* Details & Routing */}
         <div className="glass-card p-6">
           <div className="flex items-center gap-2 mb-6 text-xl font-bold text-amber-400">
             <Briefcase className="w-5 h-5" /> 2. Module Details
@@ -121,7 +117,6 @@ const CreateJob = () => {
           </div>
         </div>
 
-        {/* Footer Actions */}
         <div className="flex items-center justify-between pt-4 border-t border-[var(--glass-border)]">
           <div className="text-[var(--text-muted)] text-sm flex items-center gap-2">
              <Activity className="w-4 h-4 text-green-400" /> System Status: Ready for Broadcast
